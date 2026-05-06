@@ -1,2 +1,2 @@
-console.log("Login Test Updated");
+console.log("API test");
 
